@@ -58,6 +58,7 @@ A collection of .NET libraries providing [NetDaemon](https://github.com/net-daem
     - [WhenOnFor](#whenonfor)
     - [LimitOnDuration](#limitonduration)
   - [Unavailability of entities](#unavailability-of-entities)
+- [Support](#support)
 
 ## Available Libraries
 
@@ -538,6 +539,7 @@ foreach (var light in flattened)
 {
     light.ApplyTransition(LightSceneTemplates.Bright.AsTransition());
 }
+```
 
 ## CodeCasa.Notifications.InputSelect.NetDaemon
 
@@ -968,3 +970,8 @@ var nightTime = sunEntities.Sun
 nightTime
     .RepeatWhenEntitiesBecomeAvailable(switchEntities.LivingRoomChristmasTreeLights)
     .BindToOnOff(switchEntities.LivingRoomChristmasTreeLights);
+```
+
+## Support
+
+CodeCasa is free and open source. If it's useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/devJasper).
