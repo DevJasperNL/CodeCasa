@@ -538,6 +538,7 @@ foreach (var light in flattened)
 {
     light.ApplyTransition(LightSceneTemplates.Bright.AsTransition());
 }
+```
 
 ## CodeCasa.Notifications.InputSelect.NetDaemon
 
@@ -968,3 +969,4 @@ var nightTime = sunEntities.Sun
 nightTime
     .RepeatWhenEntitiesBecomeAvailable(switchEntities.LivingRoomChristmasTreeLights)
     .BindToOnOff(switchEntities.LivingRoomChristmasTreeLights);
+```
